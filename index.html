@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Simple Article Listing | devChallenges.io</title>
+
+    <!--You are welcome to delete these styles or modify them in your own stylesheet -->
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        height: 100vh;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .section {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 70px 20px;
+      }
+
+      .section-title {
+        font-size: 36px;
+        font-weight: 600;
+        max-width: 700px;
+        color: rgb(17, 24, 39);
+        text-align: center;
+      }
+
+      .seperator {
+        margin: 60px 0;
+      }
+
+      .container {
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+      }
+
+      .article {
+        display: flex;
+        gap: 60px;
+        max-width: 775px;
+        align-items: center;
+      }
+
+      .article img {
+        width: 170px;
+        height: 170px;
+        object-fit: cover;
+        border-radius: 12px;
+      }
+
+      .article-title {
+        font-size: 20px;
+        font-weight: 600;
+        color: rgb(17, 24, 39);
+      }
+
+      .article-content {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .article-date {
+        font-size: 14px;
+        font-weight: 500;
+        color: #4D5562;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="section">
+      <h1 class="section-title">
+        We release interesting articles about technology
+      </h1>
+      <img class="seperator" src="./resources//Seperator.svg" alt="" />
+      <div class="container">
+        <div class="article">
+          <img src="./resources/photo_1@2x.png" alt="Article Image" />
+          <div class="article-content">
+            <h2 class="article-title">
+              Unlocking the Power of Cloud Computing: A Guide to Scalable
+              Solutions
+            </h2>
+            <p class="article-date">November 12, 2024</p>
+          </div>
+        </div>
+
+        <div class="article">
+          <img src="./resources/photo_3@2x.png" alt="" />
+          <div class="article-content">
+            <h2 class="article-title">
+              The Future of AI: How Machine Learning is Revolutionizing
+              Industries
+            </h2>
+            <p class="article-date">November 12, 2024</p>
+          </div>
+        </div>
+
+        <div class="article">
+          <img src="./resources/photo_2@2x.png" alt="Article Image" />
+          <div class="article-content">
+            <h2 class="article-title">
+              The Impact of 5G on Business: How Faster Networks are Transforming
+              the Way We Work
+            </h2>
+            <p class="article-date">November 12, 2024</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- <div class="author-info">
+      Coded by <a href="#">Md Rakibul Islam</a> | Challenge by
+      <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
+        >devChallenges.io</a
+      >.
+    </div> -->
+  </body>
+</html>
